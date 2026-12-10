@@ -208,3 +208,7 @@ Va lanciato a mano o in una job notturna, non a ogni commit. La CI
 Imposta tutte le variabili in *Settings → Environment Variables*, esegui `scripts/schema.mjs` (o
 `migrate-v2.mjs`) sul database di produzione, schedula `scripts/prune.mjs` e pubblica. Senza
 `BLOB_READ_WRITE_TOKEN` gli upload rispondono 503 con messaggio esplicito.
+
+---
+
+**Progetto di [Davide Andaloro](https://andalorodavide.pages.dev).** Altri progetti e lavori nel [portfolio](https://andalorodavide.pages.dev).
